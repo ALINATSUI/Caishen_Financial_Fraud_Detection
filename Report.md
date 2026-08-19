@@ -48,3 +48,5 @@ The corresponding accuracy score: 0.9993
 #### Precision: All transactions that were flagged as fraud, how many were actually fraud?
 
 #### Recall: Of all the actual fraud transactions that exist in the dataset, how many did I actually catch. 
+
+![F1 Scores by Model](data/table.svg)
