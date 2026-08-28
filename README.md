@@ -42,12 +42,6 @@ F1 was prioritzed over accuracy because fraud makes up only ~0.07% of transactio
 ![Amount by Type](images/Txn_Amt_By_Type.png)
 
 
-
-
-
-
-
-
 ## **<u>Repository Structure</u>** ##
 
 
